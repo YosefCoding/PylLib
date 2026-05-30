@@ -1,0 +1,6 @@
+PySide6
+matplotlib
+pandas
+seaborn
+supabase
+mysql-connector-python
